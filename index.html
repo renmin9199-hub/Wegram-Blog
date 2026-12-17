@@ -1,6 +1,89 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Forward a Full-Screen Telegram Photo to Your Usual Groups on Android | Wegram Blog</title><meta name="description" content="Reuse forwarding target groups from the full-screen photo viewer in Wegram for Android, and check the result before retrying."><style>:root{color-scheme:light dark}body{margin:0;font:1.0625rem/1.65 system-ui,sans-serif;background:#f4f8ff;color:#162544}main{max-width:42rem;margin:auto;padding:clamp(1.3rem,5vw,3.5rem)}header{padding-bottom:1.4rem;border-bottom:1px solid #b4c7e2;font-size:.88rem;font-weight:700;letter-spacing:.06em}h1{font-size:clamp(2rem,6vw,3rem);line-height:1.14;letter-spacing:-.035em;margin:1.3rem 0}a{color:#184f9a;text-underline-offset:.18em}p{margin:.95rem 0}footer{font-size:.85rem;border-top:1px solid #b4c7e2;margin-top:2rem;padding-top:1rem}@media(prefers-color-scheme:dark){body{background:#101a2a;color:#e4edf8}a{color:#a9ccff}}</style><main><header>WEGRAM BLOG · ANDROID</header><article><h1>Forward a Full-Screen Telegram Photo to Your Usual Groups on Android</h1><p>You’re reviewing a photo and need to forward it to the same two chats you used yesterday. In Wegram build 74419, you can reuse a saved group of destinations without closing the photo viewer to look them up again.</p>
-<p><strong>Set up the group once.</strong> Open Settings → WE Settings → Message Actions → Set up forwarding target groups. For a first run, use two private test destinations and a photo you own.</p>
-<p><strong>Forward from the viewer.</strong> Open the photo full screen and choose Forward. In the supported picker, open My Target Groups and pick your group. Review the individual destinations before you send. A saved group remembers the selection; it does not override Telegram’s forwarding restrictions.</p>
-<p><strong>Check the result before retrying.</strong> When a receipt is available, open Latest forwarding results. If one destination is sent and another is still pending, don’t resend to the whole group. Wait for the pending result and retry only an eligible failed destination.</p>
-<p><a href="https://github.com/renmin9199-hub/Wegram-Android/releases/tag/v13.4.6-beta.74419">Release notes for build 74419</a> · <a href="https://wegram.cc/en/guides/">Wegram guides</a> · <a href="https://wegram.cc/">Download for Android</a></p>
-<p>Published by the Wegram team. Wegram is an independent Telegram client and is not affiliated with Telegram.</p></article></main></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wegram Blog | Android Guides &amp; Engineering Notes</title>
+  <meta name="description" content="Practical Android guides and engineering notes from the Wegram team. Explore workflows for using Wegram more efficiently.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#13171e">
+  <link rel="canonical" href="https://renmin9199-hub.github.io/Wegram-Blog/">
+  <meta property="og:url" content="https://renmin9199-hub.github.io/Wegram-Blog/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Wegram Blog">
+  <meta property="og:title" content="Wegram Blog | Android Guides &amp; Engineering Notes">
+  <meta property="og:description" content="Practical Android guides and engineering notes from the Wegram team. Explore workflows for using Wegram more efficiently.">
+  <link rel="stylesheet" href="assets/site.css">
+  <!-- If using Search Console HTML-tag verification, keep the exact Google-provided meta tag in this head. -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://renmin9199-hub.github.io/Wegram-Blog/#website",
+      "url": "https://renmin9199-hub.github.io/Wegram-Blog/",
+      "name": "Wegram Blog",
+      "inLanguage": "en",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Wegram team",
+        "url": "https://wegram.cc/"
+      }
+    },
+    {
+      "@type": "CollectionPage",
+      "@id": "https://renmin9199-hub.github.io/Wegram-Blog/#webpage",
+      "url": "https://renmin9199-hub.github.io/Wegram-Blog/",
+      "name": "Wegram Blog",
+      "description": "Practical Android guides and engineering notes from the Wegram team. Explore workflows for using Wegram more efficiently.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://renmin9199-hub.github.io/Wegram-Blog/#website"
+      }
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header wrap">
+    <a class="brand" href="./" aria-label="Wegram Blog home"><span class="brand-mark" aria-hidden="true">W</span><span>Wegram <span class="brand-detail">Blog</span></span></a>
+    <nav aria-label="Main navigation">
+      <a href="./" aria-current="page">Blog</a>
+      <a href="https://wegram.cc/en/guides/">Guides</a>
+      <a class="nav-download" href="https://wegram.cc/">Download Wegram <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main-content" class="wrap home-main">
+    <section class="hero" aria-labelledby="home-title">
+      <p class="eyebrow">FROM THE WEGRAM TEAM</p>
+      <h1 id="home-title">Wegram Blog<span class="gold-dot" aria-hidden="true">.</span></h1>
+      <p class="hero-copy">Practical Android guides.<br>Thoughtful ways to work with Wegram.</p>
+      <p class="hero-note">Engineering notes and everyday workflows, explained one guide at a time.</p>
+    </section>
+    <aside class="first-guide" aria-label="First guide location">
+      <p><strong>Looking for our first guide?</strong> The full-screen photo forwarding guide now has its own page.</p>
+      <a href="posts/full-screen-photo-forwarding-target-groups/">Open the original guide <span aria-hidden="true">→</span></a>
+    </aside>
+    <section class="post-index" aria-labelledby="latest-title">
+      <div class="section-heading"><h2 id="latest-title">Latest guides</h2><span>ANDROID · WORKFLOWS</span></div>
+      <!-- Add each new guide as another li in this list. Link to its directory URL. -->
+      <ul class="post-list">
+      <li class="post-card">
+        <div class="post-meta"><span class="tag">Android guide</span><time datetime="2026-12-16">2026-12-16</time></div>
+        <h3><a href="posts/full-screen-photo-forwarding-target-groups/">Forward a Full-Screen Telegram Photo to Your Usual Groups on Android</a></h3>
+        <p>Reuse forwarding target groups from the full-screen photo viewer in Wegram for Android, and check the result before retrying.</p>
+        <a class="read-link" href="posts/full-screen-photo-forwarding-target-groups/">Read the guide <span aria-hidden="true">→</span></a>
+      </li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <div><a class="footer-brand" href="./">Wegram Blog</a><p>Published by the Wegram team.</p></div>
+    <p class="independence">Wegram is an independent Telegram client and is not affiliated with Telegram.</p>
+    <a href="https://wegram.cc/">wegram.cc <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
